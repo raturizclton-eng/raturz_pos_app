@@ -1,0 +1,4 @@
+- [x] Fix number formatting in receipt to show dynamic decimals
+  - [x] Update resources/views/pesanan/index.blade.php: Change to dynamic decimal formatting for total_price and subtotal
+  - [x] Update resources/views/orders/edit.blade.php: Change to dynamic decimal formatting for total_price
+- [ ] Test the receipt display (Laravel server started)
