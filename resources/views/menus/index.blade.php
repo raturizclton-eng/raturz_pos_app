@@ -12,7 +12,7 @@
                 <tr>
                     <th>No</th>
                     <th>Nama Menu</th>
-                    <th>Kategori</th>
+                    <th>Kategori</th> 
                     <th>Harga</th>
                     <th>Deskripsi</th>
                     <th>Aksi</th>
